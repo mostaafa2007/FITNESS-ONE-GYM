@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<img width="1200" height="475" alt="https://www.image2url.com/r2/default/images/1798401562062-99cba585-384a-4f02-bda8-c44d31af2dbc.png" />
 
   <h1>Built with AI Studio</h2>
 
